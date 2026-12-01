@@ -2,7 +2,7 @@
 
 > Self-taught tech enthusiast · AI tools · Self-hosting · Docker · Open-source
 
-![Total Repos](https://img.shields.io/badge/Total_Repos-33-blue?style=flat-square) ![Last Updated](https://img.shields.io/badge/Last_Updated-2026--11--30-green?style=flat-square) ![Claude %26 AI](https://img.shields.io/badge/Claude_%26_AI-15-blueviolet?style=flat-square) ![Finance](https://img.shields.io/badge/Finance-2-yellow?style=flat-square) ![Media](https://img.shields.io/badge/Media-5-ff69b4?style=flat-square) ![Infrastructure](https://img.shields.io/badge/Infrastructure-6-orange?style=flat-square)
+![Total Repos](https://img.shields.io/badge/Total_Repos-34-blue?style=flat-square) ![Last Updated](https://img.shields.io/badge/Last_Updated-2026--12--01-green?style=flat-square) ![Claude %26 AI](https://img.shields.io/badge/Claude_%26_AI-15-blueviolet?style=flat-square) ![Finance](https://img.shields.io/badge/Finance-2-yellow?style=flat-square) ![Media](https://img.shields.io/badge/Media-5-ff69b4?style=flat-square) ![Infrastructure](https://img.shields.io/badge/Infrastructure-6-orange?style=flat-square)
 
 ---
 
@@ -52,6 +52,7 @@ mindmap
     ★ Original Work
       geto98653134684
     🧪 Experiments & Learning
+      xnotes_android
       Unlimited_OCR
       odysseus
       OpenCut
@@ -116,7 +117,7 @@ mindmap
 
 | Repo | Description | Language | Last Updated | Link |
 |------|-------------|----------|--------------|------|
-| `my-repos-catalog ★` | Auto-generated catalog of all my GitHub repos — categorized, badged, and searcha | — | 2026-11-29 | [↗](https://github.com/geto98653134684/my-repos-catalog) |
+| `my-repos-catalog ★` | Auto-generated catalog of all my GitHub repos — categorized, badged, and searcha | — | 2026-11-30 | [↗](https://github.com/geto98653134684/my-repos-catalog) |
 | `Perplexica 🍴` | Perplexica is an AI-powered search engine. It is an Open source alternative to P | — | 2025-01-11 | [↗](https://github.com/geto98653134684/Perplexica) |
 | `arc 🍴` | Arc is a customized Redpill Loader for DSM 7.x (Xpenology) with enhanced Hardwar | — | 2025-01-08 | [↗](https://github.com/geto98653134684/arc) |
 | `doclingwithollama 🍴` | Docling with Ollama - RAG on Local Files with Local Models | — | 2025-01-01 | [↗](https://github.com/geto98653134684/doclingwithollama) |
@@ -133,10 +134,11 @@ mindmap
 
 </details>
 <details>
-<summary><h3>🧪 Experiments & Learning &nbsp;<sup>3 repos</sup></h3></summary>
+<summary><h3>🧪 Experiments & Learning &nbsp;<sup>4 repos</sup></h3></summary>
 
 | Repo | Description | Language | Last Updated | Link |
 |------|-------------|----------|--------------|------|
+| `xnotes-android 🍴` | A handwriting notes and sketching app for Android with stylus support | — | 2026-11-23 | [↗](https://github.com/geto98653134684/xnotes-android) |
 | `Unlimited-OCR 🍴` | Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. | — | 2026-06-24 | [↗](https://github.com/geto98653134684/Unlimited-OCR) |
 | `odysseus 🍴` | Self-hosted AI workspace.  | — | 2026-06-06 | [↗](https://github.com/geto98653134684/odysseus) |
 | `OpenCut 🍴` | The open-source CapCut alternative | — | 2026-05-27 | [↗](https://github.com/geto98653134684/OpenCut) |
@@ -145,4 +147,4 @@ mindmap
 
 ---
 
-<sub>Generated on 2026-11-30 using GitHub Actions + Claude Code · <a href="https://github.com/geto98653134684">@geto98653134684</a></sub>
+<sub>Generated on 2026-12-01 using GitHub Actions + Claude Code · <a href="https://github.com/geto98653134684">@geto98653134684</a></sub>
