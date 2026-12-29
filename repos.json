@@ -4,7 +4,7 @@
     "description": "Auto-generated catalog of all my GitHub repos \u2014 categorized, badged, and searchable",
     "is_fork": false,
     "language": "\u2014",
-    "pushed_at": "2026-12-28",
+    "pushed_at": "2026-12-29",
     "visibility": "public",
     "stars": 0,
     "topics": [],
@@ -72,8 +72,8 @@
     "stars": 0,
     "topics": [],
     "html_url": "https://github.com/geto98653134684/OpenCut",
-    "parent": "OpenCut-app/OpenCut",
-    "parent_url": "https://github.com/OpenCut-app/OpenCut"
+    "parent": "OpenCut-app/editor",
+    "parent_url": "https://github.com/OpenCut-app/editor"
   },
   {
     "name": "openclaude",
